@@ -2,3 +2,4 @@
 - Moderator parafii akceptuje zgłoszenie
 - Kandydat się zgłasza
 - Animator parafialny wypełnia opinię przed akceptacją moderatora
+- Kandydat opłaca zaliczkę
