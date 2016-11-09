@@ -1,0 +1,4 @@
+- siostra desygnuje / zaprasza moderatora parafii
+- Moderator parafii akceptuje zgłoszenie
+- Kandydat się zgłasza
+- Animator parafialny wypełnia opinię przed akceptacją moderatora
