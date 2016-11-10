@@ -1,3 +1,6 @@
+## Ustalenia
+- krótki czas bez zaliczki (max 2 tygodnie)
+
 ## Pomysły
 - GIEŁDA MIEJSC
 - zapisy w losowej kolejności
