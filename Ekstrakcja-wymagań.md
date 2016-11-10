@@ -1,6 +1,9 @@
 ## Pomysły
 - GIEŁDA MIEJSC
 - zapisy w losowej kolejności
+- jeśli ktoś (animator, moderator, ...) ma czekające prośby o akceptację, to po zalogowaniu się / wejściu na stronę zostaje od razu przekierowany do ich listy. To po to:
+  1. żeby use case'y moderatorów były prostsze (żeby ich od razu nie zgubić w skomplikowanym UI moosocial)
+  2. żeby wywierać większą presję na załatwienie tych spraw
 
 ## Znaki zapytania
 - jaki zakres osób i rekolekcji? Czy Dzieci Boże też?
