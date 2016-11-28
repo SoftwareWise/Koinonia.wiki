@@ -1,1 +1,4 @@
 - mailgun: http://www.mailgun.com/
+- https://github.com/integrations/codecov
+- https://github.com/integrations/travis-ci ?
+- https://github.com/integrations/slack ?
